@@ -61,9 +61,8 @@ I enjoy turning ideas into working products, experimenting with modern technolog
 ## 💻 Languages
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,js,c,html,css"/>
-
+  <img src="https://skillicons.dev/icons?i=java,python,js,c,html,css"/><br>
+  <sub><b>Java • Python • JavaScript • C • HTML • CSS</b></sub>
 </p>
 
 </td>
@@ -73,9 +72,8 @@ I enjoy turning ideas into working products, experimenting with modern technolog
 ## 🎨 Frontend
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,ts"/>
-
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,ts"/><br>
+  <sub><b>React • Tailwind CSS • Vite • TypeScript</b></sub>
 </p>
 
 </td>
@@ -89,9 +87,8 @@ I enjoy turning ideas into working products, experimenting with modern technolog
 ## ⚙️ Backend & Database
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,flask,sqlite"/>
-
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,flask,sqlite"/><br>
+  <sub><b>Node.js • Supabase • Flask • SQLite</b></sub>
 </p>
 
 </td>
@@ -101,9 +98,8 @@ I enjoy turning ideas into working products, experimenting with modern technolog
 ## 🛠️ Tools
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
-
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/><br>
+  <sub><b>Git • GitHub • VS Code • Postman • Figma</b></sub>
 </p>
 
 </td>
@@ -116,64 +112,39 @@ I enjoy turning ideas into working products, experimenting with modern technolog
 
 # 🚀 Featured Projects
 
-## 🏠 DormDrop
+<table>
+<tr>
 
-### Campus Marketplace for Students
+<td width="50%" valign="top">
+
+### 🏠 DormDrop
+*Campus Marketplace for Students* — 🟢 **Active Development**
 
 > **Giving campus essentials a second life.**
 
-### 🎯 Problem
+Connects students within the same campus to easily buy and sell pre-owned books, electronics, lab equipment, and hostel essentials.
 
-Students often have useful books, electronics, lab equipment and hostel essentials they no longer need, while other students from the same college are searching for those exact items.
+- **Core Features:** Campus-exclusive marketplace, student auth, listing management, category search, saved items & buyer-seller chat
+- **Tech:** `React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `REST APIs`
 
-**DormDrop connects students within the same campus to buy and sell pre-owned items easily and affordably.**
+</td>
 
-### ✨ Key Features
+<td width="50%" valign="top">
 
-- 🛍️ Campus-exclusive marketplace
-- 📦 Create and manage product listings
-- 🔎 Search and category-based discovery
-- 🔐 Student authentication
-- ❤️ Save useful listings
-- 📱 Responsive mobile-first interface
-- 👤 Student profiles and listing management
-- 💬 Buyer-seller interaction
-
-### ⚙️ Tech Stack
-
-`React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `REST APIs`
-
-**Status:** 🟢 Active Development
-
----
-
-## 😊 Mood Journal
-
-### Mood Tracking & Analytics Platform
+### 😊 Mood Journal
+*Mood Tracking & Analytics Platform* — 🟣 **Version 1 Completed**
 
 > **Understand emotions through data.**
 
-### 🎯 Problem
+Combines daily journaling with visual mood analytics so users can track and understand emotional patterns over time.
 
-Traditional journals allow people to record their thoughts but provide little insight into how their moods change over time.
+- **Core Features:** Daily mood logging, journal entries & history, analytics dashboard, calendar heatmap & interactive charts
+- **Tech:** `Python` `Flask` `SQLite` `HTML` `CSS` `JavaScript` `Chart.js`
 
-**Mood Journal combines journaling with mood tracking and visual analytics to help users understand emotional patterns.**
+</td>
 
-### ✨ Key Features
-
-- 😊 Daily mood logging
-- 📝 Personal journal entries
-- 📊 Mood analytics dashboard
-- 🗓️ Calendar mood heatmap
-- 📈 Interactive charts
-- 📚 Journal history
-- 📱 Responsive interface
-
-### ⚙️ Tech Stack
-
-`Python` `Flask` `SQLite` `HTML` `CSS` `JavaScript` `Chart.js`
-
-**Status:** 🟣 Version 1 Completed
+</tr>
+</table>
 
 ---
 
@@ -189,37 +160,30 @@ Traditional journals allow people to record their thoughts but provide little in
 
 # 🚀 Current Focus
 
-| 🏠 Currently Building | 📚 Currently Learning |
-|:---|:---|
-| DormDrop | ☕ Java |
-| Full Stack Applications | 📊 Data Structures & Algorithms |
-| AI-powered Features | ⚛️ React Ecosystem |
-| Backend Systems | 🤖 AI Applications |
-| Product Experiences | 🏗️ Software Engineering |
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🏠 Currently Building
+- DormDrop
+- Full Stack Applications
+- AI-powered Features
+- Backend Systems
+- Product Experiences
 
-# 🎯 2026 Mission
+</td>
+<td width="50%" valign="top">
 
-```yaml
-Learning:
-  - Java
-  - Data Structures & Algorithms
-  - System Design
+### 📚 Currently Learning
+- ☕ Java
+- 📊 Data Structures & Algorithms
+- ⚛️ React Ecosystem
+- 🤖 AI Applications
+- 🏗️ Software Engineering
 
-Building:
-  - DormDrop
-  - AI Powered Applications
-  - Full Stack Projects
-
-Exploring:
-  - Artificial Intelligence
-  - Open Source
-  - Cloud Technologies
-
-Goal:
-  - Software Engineering Internship
-```
+</td>
+</tr>
+</table>
 
 ---
 
@@ -260,18 +224,6 @@ Goal:
 <img src="https://raw.githubusercontent.com/nellimanaswini-max/nellimanaswini-max/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
 
 </p>
-
----
-
-# 🎯 This Year
-
-- [ ] Build polished full-stack projects
-- [ ] Strengthen Java & DSA
-- [ ] Solve 250+ DSA problems
-- [ ] Learn System Design
-- [ ] Contribute to Open Source
-- [ ] Build my personal portfolio
-- [ ] Land a Software Engineering Internship
 
 ---
 
